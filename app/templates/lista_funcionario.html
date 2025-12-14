@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+{% load django_bootstrap5 %}
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Funcionário</title>
+    <style type="text/css">
+        html { margin: 2%; }
+    </style>
+    {% bootstrap_css %}
+    {% bootstrap_javascript %}
+</head>
+<body>
+    <h1>Dados do Funcionário</h1>
+
+    <div class="card">
+        <div class="card-body">
+            <h2>{{ fun.nome }}</h2>
+            <hr>
+            <p><strong>CPF:</strong> {{ fun.cpf }}</p>
+            <p><strong>E-mail:</strong> {{ fun.email }}</p>
+            <p><strong>Remuneração:</strong> R$ {{ fun.remuneracao }}</p>
+            
+            <br>
+            <button type="button" class="btn btn-success" onClick="history.go(-1)">Voltar</button>
+        </div>
+    </div>
+</body>
+</html>
